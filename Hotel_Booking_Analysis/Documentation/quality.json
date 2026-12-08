@@ -1,0 +1,11 @@
+{
+  "Raw rows": 119390,
+  "Exact duplicate rows flagged": 31994,
+  "Missing country": 488,
+  "Zero-night stays": 715,
+  "Clean rows": 119390,
+  "Canceled": 44224,
+  "Cancellation rate": 0.37041628277075134,
+  "Rate excluding flagged duplicates": 0.27489816467572886,
+  "Rate excluding zero nights": 0.37235306509374344
+}

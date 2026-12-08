@@ -1,0 +1,5 @@
+CREATE OR REPLACE VIEW v_arrival_month AS SELECT arrival_month, COUNT(*) AS bookings, SUM(is_canceled) AS cancellations, ROUND(100*AVG(is_canceled),4) AS cancellation_pct FROM bookings GROUP BY arrival_month;
+CREATE OR REPLACE VIEW v_distribution_channel AS SELECT distribution_channel, COUNT(*) AS bookings, SUM(is_canceled) AS cancellations, ROUND(100*AVG(is_canceled),4) AS cancellation_pct FROM bookings GROUP BY distribution_channel;
+CREATE OR REPLACE VIEW v_lead_band AS SELECT lead_band, COUNT(*) AS bookings, SUM(is_canceled) AS cancellations, ROUND(100*AVG(is_canceled),4) AS cancellation_pct FROM bookings GROUP BY lead_band;
+CREATE OR REPLACE VIEW v_deposit_type AS SELECT deposit_type, COUNT(*) AS bookings, SUM(is_canceled) AS cancellations, ROUND(100*AVG(is_canceled),4) AS cancellation_pct FROM bookings GROUP BY deposit_type;
+CREATE OR REPLACE VIEW v_hotel AS SELECT hotel, COUNT(*) AS bookings, SUM(is_canceled) AS cancellations, ROUND(100*AVG(is_canceled),4) AS cancellation_pct FROM bookings GROUP BY hotel;
